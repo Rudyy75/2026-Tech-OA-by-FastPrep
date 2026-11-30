@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Anthropic**|[Banking System, Part 3: Scheduled Payments](https://www.fastprep.io/problems/anthropic-banking-system-part-3)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-banking-system-part-3)|Jul 10, 2026|
 |**Anthropic**|[Banking System, Part 4: Merging and Balance History](https://www.fastprep.io/problems/anthropic-banking-system-part-4)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-banking-system-part-4)|Jul 10, 2026|
 |**Amazon**|[Number of Atoms](https://www.fastprep.io/problems/amazon-number-of-atoms)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-number-of-atoms)|Jul 10, 2026|
 |**Amazon**|[Minimum Redistribution Cost](https://www.fastprep.io/problems/amazon-minimum-redistribution-cost)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-minimum-redistribution-cost)|Jul 10, 2026|

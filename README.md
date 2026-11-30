@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (2,138)](formats/coding.md) · [SQL (29)](formats/sql.md) · [System design (765)](formats/system-design.md) · [Low-level design (237)](formats/low-level-design.md) · [AI coding (163)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (2,138)](formats/coding.md) · [SQL (29)](formats/sql.md) · [System design (765)](formats/system-design.md) · [Low-level design (238)](formats/low-level-design.md) · [AI coding (163)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -34,6 +34,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
 |**Notion**|[Design a Dashboard of Database Widgets](https://www.fastprep.io/low-level-design/database-widget-dashboard)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/database-widget-dashboard)|🔥 Nov 29, 2026|
+|**Rubrik**|[Design and Implement a Thread-Safe Lease Manager](https://www.fastprep.io/low-level-design/thread-safe-lease-manager)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-lease-manager)|🔥 Nov 29, 2026|
 |**Amazon / Tesla / Datadog / Oracle / Fleetx**|[Design a Video Storage and Streaming Platform](https://www.fastprep.io/system-design/video-storage-streaming-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/video-storage-streaming-platform)|🔥 Nov 28, 2026|
 |**DoorDash / Robinhood / Snowflake / Postman / Figma / LinkedIn / Airbnb / Nextdoor / Decagon / Amazon / Cursor / Temporal / Sumo Logic / Zip / HyperVerge / NVIDIA / Paytm**|[Design a Scheduled Job Execution System](https://www.fastprep.io/system-design/scheduled-job-execution-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/scheduled-job-execution-system)|🔥 Nov 28, 2026|
 |**Fleetx**|[Design a Vehicle Overspeed Alert System](https://www.fastprep.io/system-design/vehicle-overspeed-alert-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-overspeed-alert-system)|🔥 Nov 28, 2026|
@@ -1667,5 +1668,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**OpenAI**|[Versioned Social Network](https://www.fastprep.io/problems/openai-versioned-social-network)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-versioned-social-network)|Jul 10, 2026|
 |**Anthropic**|[Banking System, Part 1: Accounts and Transfers](https://www.fastprep.io/problems/anthropic-banking-system-part-1)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-banking-system-part-1)|Jul 10, 2026|
 |**Anthropic**|[Banking System, Part 2: Top Spenders](https://www.fastprep.io/problems/anthropic-banking-system-part-2)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-banking-system-part-2)|Jul 10, 2026|
-|**Anthropic**|[Banking System, Part 3: Scheduled Payments](https://www.fastprep.io/problems/anthropic-banking-system-part-3)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-banking-system-part-3)|Jul 10, 2026|
 <a id="bottom"></a>
