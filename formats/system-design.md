@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**770 questions**
+**777 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -208,7 +208,7 @@
 |**Modular / Unity / Faire / The Walt Disney Company**|[Design a Machine Learning Feature Store](https://www.fastprep.io/system-design/machine-learning-feature-store)|[![Practice][p]](https://www.fastprep.io/system-design/machine-learning-feature-store)|Oct 18, 2026|
 |**Keychain / Headlands Technologies / Anyscale**|[Design a Future-Time Job Scheduler](https://www.fastprep.io/system-design/future-time-job-scheduler)|[![Practice][p]](https://www.fastprep.io/system-design/future-time-job-scheduler)|Oct 18, 2026|
 |**Agoda**|[Design a Supplier Booking-Pull Platform](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|[![Practice][p]](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|Oct 17, 2026|
-|**Airtable / Meta / Microsoft / LinkedIn**|[Design a Backend Search Engine](https://www.fastprep.io/system-design/backend-search-engine)|[![Practice][p]](https://www.fastprep.io/system-design/backend-search-engine)|Oct 17, 2026|
+|**Airtable / Meta / Microsoft / LinkedIn / Zillow**|[Design a Backend Search Engine](https://www.fastprep.io/system-design/backend-search-engine)|[![Practice][p]](https://www.fastprep.io/system-design/backend-search-engine)|Oct 17, 2026|
 |**Klaviyo**|[AI Engineer Intern Mock: Explain and Extend Your AI Project](https://www.fastprep.io/system-design/mock-ai-intern-project-retrospective)|[![Practice][p]](https://www.fastprep.io/system-design/mock-ai-intern-project-retrospective)|Oct 16, 2026|
 |**OpenAI**|[Design a Cloud Coding Workspace](https://www.fastprep.io/system-design/cloud-coding-workspace)|[![Practice][p]](https://www.fastprep.io/system-design/cloud-coding-workspace)|Oct 16, 2026|
 |**Apple**|[Design a Distributed Cache with an Index Database](https://www.fastprep.io/system-design/distributed-cache-with-index-metadata)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-cache-with-index-metadata)|Oct 16, 2026|
@@ -520,7 +520,7 @@
 |**Apple**|[Design an Online Voting Service](https://www.fastprep.io/system-design/online-voting-service)|[![Practice][p]](https://www.fastprep.io/system-design/online-voting-service)|Aug 01, 2026|
 |**Chicago Trading Company**|[Design a Pre-Trade Risk Checking System](https://www.fastprep.io/system-design/pre-trade-risk-checking-system)|[![Practice][p]](https://www.fastprep.io/system-design/pre-trade-risk-checking-system)|Jul 31, 2026|
 |**Plaid**|[Design an Embedded Pay-by-Bank Checkout](https://www.fastprep.io/system-design/embedded-pay-by-bank-checkout)|[![Practice][p]](https://www.fastprep.io/system-design/embedded-pay-by-bank-checkout)|Jul 31, 2026|
-|**Opendoor**|[Map-Based Home Search Backend](https://www.fastprep.io/system-design/map-home-search-backend)|[![Practice][p]](https://www.fastprep.io/system-design/map-home-search-backend)|Jul 30, 2026|
+|**Opendoor / Zillow**|[Map-Based Home Search Backend](https://www.fastprep.io/system-design/map-home-search-backend)|[![Practice][p]](https://www.fastprep.io/system-design/map-home-search-backend)|Jul 30, 2026|
 |**Databricks / Highspot**|[Music Playlist System](https://www.fastprep.io/system-design/music-playlist-system)|[![Practice][p]](https://www.fastprep.io/system-design/music-playlist-system)|Jul 30, 2026|
 |**Databricks**|[Bookstore Batch Book-Price API](https://www.fastprep.io/system-design/bookstore-batch-book-price-api)|[![Practice][p]](https://www.fastprep.io/system-design/bookstore-batch-book-price-api)|Jul 29, 2026|
 |**Rippling**|[Design an Exact-Room Hotel Reservation System](https://www.fastprep.io/system-design/exact-room-hotel-reservation-system)|[![Practice][p]](https://www.fastprep.io/system-design/exact-room-hotel-reservation-system)|Jul 29, 2026|
@@ -594,6 +594,7 @@
 |**Scale AI**|[Design an Insurance Claims RAG Agent](https://www.fastprep.io/system-design/insurance-claims-rag-agent)|[![Practice][p]](https://www.fastprep.io/system-design/insurance-claims-rag-agent)|Apr 13, 2026|
 |**Retool**|[Design a Dog Walking and Sitting Booking Platform](https://www.fastprep.io/system-design/dog-care-booking-platform)|[![Practice][p]](https://www.fastprep.io/system-design/dog-care-booking-platform)|Mar 24, 2026|
 |**Microsoft**|[Design SFT and RL for Consistent LLM Answers](https://www.fastprep.io/system-design/llm-response-consistency-sft-and-rl)|[![Practice][p]](https://www.fastprep.io/system-design/llm-response-consistency-sft-and-rl)|Mar 20, 2026|
+|**Zillow**|[Design a Tractor Telemetry System](https://www.fastprep.io/system-design/tractor-telemetry-system)|[![Practice][p]](https://www.fastprep.io/system-design/tractor-telemetry-system)|Mar 17, 2026|
 |**WhatNot**|[Design a Livestream Ranking Serving API](https://www.fastprep.io/system-design/livestream-ranking-serving-api)|[![Practice][p]](https://www.fastprep.io/system-design/livestream-ranking-serving-api)|Mar 07, 2026|
 |**Figma**|[Design a Browser-Based Graphics Editor](https://www.fastprep.io/system-design/browser-graphics-editor)|[![Practice][p]](https://www.fastprep.io/system-design/browser-graphics-editor)|Feb 12, 2026|
 |**AMD**|[GPU Context-Switching Software Stack](https://www.fastprep.io/system-design/gpu-context-switching-software-stack)|[![Practice][p]](https://www.fastprep.io/system-design/gpu-context-switching-software-stack)|Feb 12, 2026|
@@ -622,10 +623,12 @@
 |**Wayfair / Atlassian / Better.com**|[Review and Scale a Fixed-Stage Document Pipeline](https://www.fastprep.io/system-design/fixed-stage-document-pipeline-capacity)|[![Practice][p]](https://www.fastprep.io/system-design/fixed-stage-document-pipeline-capacity)|Oct 26, 2025|
 |**Atlassian / Wayfair**|[Reconcile Expected Requests Against Success Logs](https://www.fastprep.io/system-design/expected-request-success-evidence-reconciliation)|[![Practice][p]](https://www.fastprep.io/system-design/expected-request-success-evidence-reconciliation)|Oct 26, 2025|
 |**Tennr / Wayfair / Atlassian**|[Design a Horizontally Scaled PostgreSQL Database](https://www.fastprep.io/system-design/horizontally-scaled-postgresql-database)|[![Practice][p]](https://www.fastprep.io/system-design/horizontally-scaled-postgresql-database)|Oct 26, 2025|
+|**Zillow**|[Design Saved Home Searches](https://www.fastprep.io/system-design/saved-home-searches)|[![Practice][p]](https://www.fastprep.io/system-design/saved-home-searches)|Oct 23, 2025|
 |**Google**|[Design Cost-Aware Content Integrity Decisions](https://www.fastprep.io/system-design/cost-aware-content-integrity-decisions)|[![Practice][p]](https://www.fastprep.io/system-design/cost-aware-content-integrity-decisions)|Oct 18, 2025|
 |**Google**|[Design a Visual Similarity Search System](https://www.fastprep.io/system-design/visual-similarity-search-system)|[![Practice][p]](https://www.fastprep.io/system-design/visual-similarity-search-system)|Oct 16, 2025|
 |**Datadog**|[Design a Frontend Alarm Management Console](https://www.fastprep.io/system-design/frontend-alarm-management-console)|[![Practice][p]](https://www.fastprep.io/system-design/frontend-alarm-management-console)|Oct 16, 2025|
 |**Capital One**|[Design a Mobile Weather Forecast App](https://www.fastprep.io/system-design/mobile-weather-forecast-app)|[![Practice][p]](https://www.fastprep.io/system-design/mobile-weather-forecast-app)|Oct 14, 2025|
+|**Zillow**|[Design a Hosted Email Service](https://www.fastprep.io/system-design/hosted-email-service)|[![Practice][p]](https://www.fastprep.io/system-design/hosted-email-service)|Oct 13, 2025|
 |**Datadog**|[Design a Flight Deal Notification Service](https://www.fastprep.io/system-design/flight-deal-notification-service)|[![Practice][p]](https://www.fastprep.io/system-design/flight-deal-notification-service)|Oct 09, 2025|
 |**Microsoft**|[Design RAG-Assisted Kusto Query Generation](https://www.fastprep.io/system-design/rag-assisted-kusto-query-generation)|[![Practice][p]](https://www.fastprep.io/system-design/rag-assisted-kusto-query-generation)|Oct 08, 2025|
 |**Microsoft**|[Optimize LLM Inference Across Model and Infrastructure](https://www.fastprep.io/system-design/llm-inference-latency-cost-optimization)|[![Practice][p]](https://www.fastprep.io/system-design/llm-inference-latency-cost-optimization)|Oct 08, 2025|
@@ -712,6 +715,7 @@
 |**WhatNot**|[Design Daily JSON Ingestion into a Data Warehouse](https://www.fastprep.io/system-design/daily-json-warehouse-ingestion)|[![Practice][p]](https://www.fastprep.io/system-design/daily-json-warehouse-ingestion)|Jun 30, 2023|
 |**Headlands Technologies**|[Design Distributed Unused-Code Analysis](https://www.fastprep.io/system-design/distributed-unused-code-analysis)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-unused-code-analysis)|Jun 28, 2023|
 |**Runway**|[Video Content Analysis Platform](https://www.fastprep.io/system-design/video-content-analysis-platform)|[![Practice][p]](https://www.fastprep.io/system-design/video-content-analysis-platform)|Apr 04, 2023|
+|**Zillow**|[Design Image Serving for a Home-Listing Site](https://www.fastprep.io/system-design/listing-image-serving)|[![Practice][p]](https://www.fastprep.io/system-design/listing-image-serving)|Feb 03, 2023|
 |**Bloomberg LP**|[Design Capacity-Weighted Cache Routing](https://www.fastprep.io/system-design/capacity-weighted-cache-routing)|[![Practice][p]](https://www.fastprep.io/system-design/capacity-weighted-cache-routing)|Nov 21, 2022|
 |**Microsoft**|[Design Website Classification with Crowd-Labeled Data](https://www.fastprep.io/system-design/website-classification-crowd-labels)|[![Practice][p]](https://www.fastprep.io/system-design/website-classification-crowd-labels)|Oct 31, 2022|
 |**Palantir**|[Design a Farm Pest Alert System](https://www.fastprep.io/system-design/farm-pest-alert-system)|[![Practice][p]](https://www.fastprep.io/system-design/farm-pest-alert-system)|Oct 25, 2022|
@@ -777,5 +781,8 @@
 |**Apple**|[Design a Recursive DNS Resolver](https://www.fastprep.io/system-design/recursive-dns-resolver)|[![Practice][p]](https://www.fastprep.io/system-design/recursive-dns-resolver)|Jan 22, 2019|
 |**Capital One**|[Design Secure Storage for Customer Financial Data](https://www.fastprep.io/system-design/customer-financial-data-vault)|[![Practice][p]](https://www.fastprep.io/system-design/customer-financial-data-vault)|Nov 10, 2018|
 |**Morgan Stanley**|[Design a Company Payroll Allocation Database](https://www.fastprep.io/system-design/company-payroll-allocation-database)|[![Practice][p]](https://www.fastprep.io/system-design/company-payroll-allocation-database)|May 11, 2018|
+|**Zillow**|[Design a Mobile Chat App](https://www.fastprep.io/system-design/mobile-chat-app)|[![Practice][p]](https://www.fastprep.io/system-design/mobile-chat-app)|Apr 01, 2018|
+|**Zillow**|[Design a Mobile Contacts App](https://www.fastprep.io/system-design/mobile-contacts-app)|[![Practice][p]](https://www.fastprep.io/system-design/mobile-contacts-app)|Apr 01, 2018|
 |**ZipRecruiter**|[Design a Community URL Shortening Service](https://www.fastprep.io/system-design/community-url-shortening-service)|[![Practice][p]](https://www.fastprep.io/system-design/community-url-shortening-service)|Feb 03, 2017|
+|**Zillow**|[Design Memory-Efficient Loading of a Large Dataset](https://www.fastprep.io/system-design/memory-efficient-large-dataset-load)|[![Practice][p]](https://www.fastprep.io/system-design/memory-efficient-large-dataset-load)|Apr 01, 2015|
 <a id="bottom"></a>
