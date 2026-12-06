@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**778 questions**
+**779 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -17,6 +17,7 @@
 |**Stripe / PhonePe / Broccoli AI / The Walt Disney Company**|[Design a Feature Flag Platform](https://www.fastprep.io/system-design/feature-flag-platform)|[![Practice][p]](https://www.fastprep.io/system-design/feature-flag-platform)|🔥 Dec 04, 2026|
 |**Careem / Cohesity / NVIDIA / LinkedIn / WisdomAI**|[Design a Highly Available Distributed Key-Value Store](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|[![Practice][p]](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|🔥 Dec 04, 2026|
 |**OpenAI**|[Design a Cloud Coding Workspace](https://www.fastprep.io/system-design/cloud-coding-workspace)|[![Practice][p]](https://www.fastprep.io/system-design/cloud-coding-workspace)|🔥 Dec 04, 2026|
+|**Harvey**|[Design an LLM Provider Gateway with Product Priorities](https://www.fastprep.io/system-design/priority-aware-llm-provider-gateway)|[![Practice][p]](https://www.fastprep.io/system-design/priority-aware-llm-provider-gateway)|🔥 Dec 04, 2026|
 |**Brex**|[Design a Peer-to-Peer Money Transfer System](https://www.fastprep.io/system-design/peer-to-peer-money-transfer-system)|[![Practice][p]](https://www.fastprep.io/system-design/peer-to-peer-money-transfer-system)|🔥 Dec 03, 2026|
 |**Databricks**|[Design a Budget-Capped Book Purchase Across Many Sellers](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|[![Practice][p]](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|🔥 Dec 03, 2026|
 |**Pinterest / Apple**|[Design a Real-Time Category Leaderboard](https://www.fastprep.io/system-design/real-time-category-leaderboard)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-category-leaderboard)|🔥 Dec 03, 2026|
@@ -66,7 +67,7 @@
 |**Apple**|[Design an AI Agent That Processes a Data Stream](https://www.fastprep.io/system-design/agentic-data-stream-processing)|[![Practice][p]](https://www.fastprep.io/system-design/agentic-data-stream-processing)|🔥 Nov 23, 2026|
 |**Roblox**|[Design Protection for a Public Website](https://www.fastprep.io/system-design/website-protection-platform)|[![Practice][p]](https://www.fastprep.io/system-design/website-protection-platform)|🔥 Nov 23, 2026|
 |**Notion / Juniper Square / hims & hers / Hinge**|[Design an Event Data Warehouse Platform](https://www.fastprep.io/system-design/event-data-warehouse-platform)|[![Practice][p]](https://www.fastprep.io/system-design/event-data-warehouse-platform)|🔥 Nov 22, 2026|
-|**Rippling**|[Design a Hotel Booking Platform with Multi-Source Ingestion](https://www.fastprep.io/system-design/multi-source-hotel-ingestion-and-booking)|[![Practice][p]](https://www.fastprep.io/system-design/multi-source-hotel-ingestion-and-booking)|🔥 Nov 21, 2026|
+|**Rippling**|[Design a Hotel Booking Platform with Multi-Source Ingestion](https://www.fastprep.io/system-design/multi-source-hotel-ingestion-and-booking)|[![Practice][p]](https://www.fastprep.io/system-design/multi-source-hotel-ingestion-and-booking)|🆕 Nov 21, 2026|
 |**Lyft / WhatNot**|[Donation Platform](https://www.fastprep.io/system-design/donation-platform)|[![Practice][p]](https://www.fastprep.io/system-design/donation-platform)|🆕 Nov 20, 2026|
 |**Perplexity AI**|[Design Durable Long-Running Agentic Query Execution](https://www.fastprep.io/system-design/long-running-agentic-query-execution)|[![Practice][p]](https://www.fastprep.io/system-design/long-running-agentic-query-execution)|🆕 Nov 20, 2026|
 |**Bloomberg LP**|[Design a Book Upload and Search Service](https://www.fastprep.io/system-design/book-upload-and-search-service)|[![Practice][p]](https://www.fastprep.io/system-design/book-upload-and-search-service)|🆕 Nov 19, 2026|
@@ -192,12 +193,12 @@
 |**LinkedIn**|[Design Sliding-Window Exception Rankings](https://www.fastprep.io/system-design/sliding-window-exception-rankings)|[![Practice][p]](https://www.fastprep.io/system-design/sliding-window-exception-rankings)|🆕 Oct 23, 2026|
 |**Amazon**|[Customer Support Chat Platform](https://www.fastprep.io/system-design/customer-support-chat-platform)|[![Practice][p]](https://www.fastprep.io/system-design/customer-support-chat-platform)|🆕 Oct 22, 2026|
 |**Keka HR**|[Design an Admin Trip Assignment System](https://www.fastprep.io/system-design/admin-trip-driver-assignment-system)|[![Practice][p]](https://www.fastprep.io/system-design/admin-trip-driver-assignment-system)|🆕 Oct 22, 2026|
-|**Confluent**|[Design a Podcast Subscription Feed API and Data Model](https://www.fastprep.io/system-design/podcast-subscription-feed-api-data-model)|[![Practice][p]](https://www.fastprep.io/system-design/podcast-subscription-feed-api-data-model)|🆕 Oct 21, 2026|
-|**eBay**|[Design a Multi-Tenant Model Registry and Sharing Platform](https://www.fastprep.io/system-design/multi-tenant-model-registry-and-sharing-platform)|[![Practice][p]](https://www.fastprep.io/system-design/multi-tenant-model-registry-and-sharing-platform)|🆕 Oct 21, 2026|
-|**Amazon**|[Design a Prescription Eyewear Ordering Platform](https://www.fastprep.io/system-design/prescription-eyewear-ordering-platform)|[![Practice][p]](https://www.fastprep.io/system-design/prescription-eyewear-ordering-platform)|🆕 Oct 21, 2026|
-|**Syfe / Google**|[Design A Token-Limited Multi-Profile Chat](https://www.fastprep.io/system-design/token-limited-multi-profile-chat)|[![Practice][p]](https://www.fastprep.io/system-design/token-limited-multi-profile-chat)|🆕 Oct 21, 2026|
-|**Okta**|[Design a Device Status Collection Platform](https://www.fastprep.io/system-design/device-status-collection-platform)|[![Practice][p]](https://www.fastprep.io/system-design/device-status-collection-platform)|🆕 Oct 21, 2026|
-|**Zoox**|[Design Accurate Video View Counts](https://www.fastprep.io/system-design/video-view-count-analytics)|[![Practice][p]](https://www.fastprep.io/system-design/video-view-count-analytics)|🆕 Oct 21, 2026|
+|**Confluent**|[Design a Podcast Subscription Feed API and Data Model](https://www.fastprep.io/system-design/podcast-subscription-feed-api-data-model)|[![Practice][p]](https://www.fastprep.io/system-design/podcast-subscription-feed-api-data-model)|Oct 21, 2026|
+|**eBay**|[Design a Multi-Tenant Model Registry and Sharing Platform](https://www.fastprep.io/system-design/multi-tenant-model-registry-and-sharing-platform)|[![Practice][p]](https://www.fastprep.io/system-design/multi-tenant-model-registry-and-sharing-platform)|Oct 21, 2026|
+|**Amazon**|[Design a Prescription Eyewear Ordering Platform](https://www.fastprep.io/system-design/prescription-eyewear-ordering-platform)|[![Practice][p]](https://www.fastprep.io/system-design/prescription-eyewear-ordering-platform)|Oct 21, 2026|
+|**Syfe / Google**|[Design A Token-Limited Multi-Profile Chat](https://www.fastprep.io/system-design/token-limited-multi-profile-chat)|[![Practice][p]](https://www.fastprep.io/system-design/token-limited-multi-profile-chat)|Oct 21, 2026|
+|**Okta**|[Design a Device Status Collection Platform](https://www.fastprep.io/system-design/device-status-collection-platform)|[![Practice][p]](https://www.fastprep.io/system-design/device-status-collection-platform)|Oct 21, 2026|
+|**Zoox**|[Design Accurate Video View Counts](https://www.fastprep.io/system-design/video-view-count-analytics)|[![Practice][p]](https://www.fastprep.io/system-design/video-view-count-analytics)|Oct 21, 2026|
 |**Amazon / Instacart / Zip / Nykaa / Flipkart**|[Design a Last-Unit Inventory Reservation Service](https://www.fastprep.io/system-design/last-unit-inventory-reservation)|[![Practice][p]](https://www.fastprep.io/system-design/last-unit-inventory-reservation)|Oct 20, 2026|
 |**Snowflake**|[Declarative Cluster Control Plane](https://www.fastprep.io/system-design/declarative-cluster-control-plane)|[![Practice][p]](https://www.fastprep.io/system-design/declarative-cluster-control-plane)|Oct 19, 2026|
 |**Snowflake**|[Design a Resilient Third-Party Token Client](https://www.fastprep.io/system-design/resilient-third-party-token-client)|[![Practice][p]](https://www.fastprep.io/system-design/resilient-third-party-token-client)|Oct 19, 2026|
