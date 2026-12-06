@@ -2,13 +2,14 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**243 questions**
+**244 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
 |**Meesho**|[Quick Commerce Grocery Delivery](https://www.fastprep.io/low-level-design/quick-commerce-grocery-delivery)|[![Practice][p]](https://www.fastprep.io/low-level-design/quick-commerce-grocery-delivery)|🔥 Dec 05, 2026|
+|**Visa**|[Load Balancer with Pluggable Strategies](https://www.fastprep.io/low-level-design/load-balancer-strategies)|[![Practice][p]](https://www.fastprep.io/low-level-design/load-balancer-strategies)|🔥 Dec 05, 2026|
 |**Amazon / Amazon Web Services**|[Design File-System Search with Symlink Safety](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|[![Practice][p]](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|🔥 Dec 04, 2026|
 |**PhonePe**|[Design and Implement a To-Do Workflow Application](https://www.fastprep.io/low-level-design/to-do-workflow-application)|[![Practice][p]](https://www.fastprep.io/low-level-design/to-do-workflow-application)|🔥 Dec 04, 2026|
 |**Flipkart**|[Smart Home Automation System](https://www.fastprep.io/low-level-design/smart-home-automation-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/smart-home-automation-system)|🔥 Dec 03, 2026|
