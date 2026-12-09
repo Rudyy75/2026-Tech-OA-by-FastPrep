@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (2,138)](formats/coding.md) · [SQL (29)](formats/sql.md) · [System design (787)](formats/system-design.md) · [Low-level design (249)](formats/low-level-design.md) · [AI coding (166)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (2,138)](formats/coding.md) · [SQL (29)](formats/sql.md) · [System design (789)](formats/system-design.md) · [Low-level design (249)](formats/low-level-design.md) · [AI coding (166)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -43,6 +43,8 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Infosys / Waymo / Goldman Sachs / Onehouse / Amazon / Meta / Flipkart / Luma AI / Motive / TrueFoundry / Palantir / Bloomberg LP / Salesforce / Indium**|[Design Ride-Hailing Dispatch and Trip Lifecycle](https://www.fastprep.io/system-design/regional-ride-hailing-dispatch-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/regional-ride-hailing-dispatch-system)|🔥 Dec 06, 2026|
 |**Meta**|[Design a Data Model for a Short-Video Feature Launch Report](https://www.fastprep.io/system-design/short-video-launch-success-data-model)|System design|[![Practice][p]](https://www.fastprep.io/system-design/short-video-launch-success-data-model)|🔥 Dec 06, 2026|
 |**Revrr**|[Design a Parcel Locker Search and Reservation Service](https://www.fastprep.io/system-design/parcel-locker-search-and-reservation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/parcel-locker-search-and-reservation)|🔥 Dec 06, 2026|
+|**Meta**|[Design Expansion Metrics and a Star Schema for Car Rental Locations](https://www.fastprep.io/system-design/car-rental-network-expansion-data-model)|System design|[![Practice][p]](https://www.fastprep.io/system-design/car-rental-network-expansion-data-model)|🔥 Dec 06, 2026|
+|**Meta**|[Design Food Delivery Metrics and a Restaurant Order Data Model](https://www.fastprep.io/system-design/food-delivery-marketplace-data-model)|System design|[![Practice][p]](https://www.fastprep.io/system-design/food-delivery-marketplace-data-model)|🔥 Dec 06, 2026|
 |**Pinterest / Amazon / Zoom / Goldman Sachs / Meta / Adobe / Rippling / Plaud / Nextdoor / Bloomberg LP / Meesho**|[Design a Following News Feed Service](https://www.fastprep.io/system-design/following-news-feed-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/following-news-feed-service)|🔥 Dec 05, 2026|
 |**Meesho**|[Quick Commerce Grocery Delivery](https://www.fastprep.io/low-level-design/quick-commerce-grocery-delivery)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/quick-commerce-grocery-delivery)|🔥 Dec 05, 2026|
 |**Nuro / Motive**|[Design a Vehicle Sensor and Obstacle Data Platform](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|🔥 Dec 05, 2026|
@@ -1662,6 +1664,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Rippling**|[Server Upgrade Planning](https://www.fastprep.io/problems/rippling-server-upgrade-planning)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-server-upgrade-planning)|Jul 12, 2026|
 |**Rippling**|[Shortest Substring](https://www.fastprep.io/problems/rippling-shortest-substring)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-shortest-substring)|Jul 12, 2026|
 |**Rippling**|[Lexicographically Minimum Stack Encryption](https://www.fastprep.io/problems/rippling-lexicographically-minimum-encryption)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-lexicographically-minimum-encryption)|Jul 12, 2026|
-|**Rippling**|[Minimum Account Settlements](https://www.fastprep.io/problems/rippling-minimum-account-settlements)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-minimum-account-settlements)|Jul 12, 2026|
-|**Rippling**|[Matrix Region Sum](https://www.fastprep.io/problems/rippling-matrix-block-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-matrix-block-sum)|Jul 12, 2026|
 <a id="bottom"></a>
