@@ -8,6 +8,7 @@
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Bloomberg LP / Verkada**|[Design a Wordle Game Round](https://www.fastprep.io/low-level-design/wordle-game-round)|[![Practice][p]](https://www.fastprep.io/low-level-design/wordle-game-round)|🔥 Dec 13, 2026|
 |**Decagon**|[Design an AI Agent Rule Configuration Domain](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|[![Practice][p]](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|🔥 Dec 11, 2026|
 |**SentinelOne / PhonePe / Palo Alto Networks**|[Design a Thread-Safe Queryable Logger Library](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|🔥 Dec 11, 2026|
 |**Apple**|[Design and Implement a Data Collector with Pluggable Aggregations and Deduplication](https://www.fastprep.io/low-level-design/pluggable-aggregation-data-collector)|[![Practice][p]](https://www.fastprep.io/low-level-design/pluggable-aggregation-data-collector)|🔥 Dec 11, 2026|
@@ -26,8 +27,8 @@
 |**Shopify**|[Design and Implement Movie Seat Reservations](https://www.fastprep.io/low-level-design/cinema-seat-reservations)|[![Practice][p]](https://www.fastprep.io/low-level-design/cinema-seat-reservations)|🔥 Dec 03, 2026|
 |**Amazon**|[Design a Pizza Ordering Domain](https://www.fastprep.io/low-level-design/pizza-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/pizza-order-domain)|🔥 Dec 02, 2026|
 |**Navan / Cashfree Payments**|[Design a Calendar Availability Scheduler](https://www.fastprep.io/low-level-design/calendar-availability-scheduler)|[![Practice][p]](https://www.fastprep.io/low-level-design/calendar-availability-scheduler)|🔥 Dec 02, 2026|
-|**Notion**|[Design a Dashboard of Database Widgets](https://www.fastprep.io/low-level-design/database-widget-dashboard)|[![Practice][p]](https://www.fastprep.io/low-level-design/database-widget-dashboard)|🔥 Nov 29, 2026|
-|**Rubrik**|[Design and Implement a Thread-Safe Lease Manager](https://www.fastprep.io/low-level-design/thread-safe-lease-manager)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-lease-manager)|🔥 Nov 29, 2026|
+|**Notion**|[Design a Dashboard of Database Widgets](https://www.fastprep.io/low-level-design/database-widget-dashboard)|[![Practice][p]](https://www.fastprep.io/low-level-design/database-widget-dashboard)|🆕 Nov 29, 2026|
+|**Rubrik**|[Design and Implement a Thread-Safe Lease Manager](https://www.fastprep.io/low-level-design/thread-safe-lease-manager)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-lease-manager)|🆕 Nov 29, 2026|
 |**Fleetx**|[Design and Implement a Multi-Window Sliding Rate Limiter](https://www.fastprep.io/low-level-design/multi-window-sliding-rate-limiter)|[![Practice][p]](https://www.fastprep.io/low-level-design/multi-window-sliding-rate-limiter)|🆕 Nov 28, 2026|
 |**Salesforce / The Trade Desk / Morgan Stanley / Microsoft / C3.ai / Arista Networks**|[Design an Elevator Control System](https://www.fastprep.io/low-level-design/elevator-dispatch-control-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/elevator-dispatch-control-domain)|🆕 Nov 27, 2026|
 |**Arista Networks**|[Design a Timing-Wheel Timer](https://www.fastprep.io/low-level-design/timing-wheel-timer)|[![Practice][p]](https://www.fastprep.io/low-level-design/timing-wheel-timer)|🆕 Nov 27, 2026|
@@ -58,7 +59,7 @@
 |**The D.E. Shaw Group / Uber / Infosys**|[Design and Implement a Parking Lot](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|[![Practice][p]](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|🆕 Nov 05, 2026|
 |**Microsoft**|[Design an Online Shopping Order Lifecycle](https://www.fastprep.io/low-level-design/online-shopping-order-lifecycle)|[![Practice][p]](https://www.fastprep.io/low-level-design/online-shopping-order-lifecycle)|🆕 Nov 05, 2026|
 |**The D.E. Shaw Group**|[Design a Snakes and Ladders Game](https://www.fastprep.io/low-level-design/snakes-and-ladders-game)|[![Practice][p]](https://www.fastprep.io/low-level-design/snakes-and-ladders-game)|🆕 Oct 30, 2026|
-|**Autodesk**|[Design a Shape Transformation Engine](https://www.fastprep.io/low-level-design/shape-transformation-engine)|[![Practice][p]](https://www.fastprep.io/low-level-design/shape-transformation-engine)|🆕 Oct 29, 2026|
+|**Autodesk**|[Design a Shape Transformation Engine](https://www.fastprep.io/low-level-design/shape-transformation-engine)|[![Practice][p]](https://www.fastprep.io/low-level-design/shape-transformation-engine)|Oct 29, 2026|
 |**Commvault / Oracle / Adobe**|[Design a Chess Move Validation Model](https://www.fastprep.io/low-level-design/chess-move-validation)|[![Practice][p]](https://www.fastprep.io/low-level-design/chess-move-validation)|Oct 27, 2026|
 |**Google / The D.E. Shaw Group**|[Design and Implement a Meeting-Room Scheduler](https://www.fastprep.io/low-level-design/meeting-room-scheduler)|[![Practice][p]](https://www.fastprep.io/low-level-design/meeting-room-scheduler)|Oct 26, 2026|
 |**The D.E. Shaw Group**|[Design a Round-Based Tactical Shooter Match](https://www.fastprep.io/low-level-design/tactical-shooter-match-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/tactical-shooter-match-domain)|Oct 26, 2026|
@@ -67,7 +68,6 @@
 |**FamPay / Atlassian / Hudson River Trading**|[Design and Implement a Per-User Rate Limiter](https://www.fastprep.io/low-level-design/per-user-rate-limiter-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/per-user-rate-limiter-domain)|Oct 23, 2026|
 |**Angel One**|[Design a Price-Triggered Limit Order Domain](https://www.fastprep.io/low-level-design/price-triggered-limit-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/price-triggered-limit-order-domain)|Oct 23, 2026|
 |**Shopify**|[Design and Implement Car Rental Reservations](https://www.fastprep.io/low-level-design/car-rental-reservations)|[![Practice][p]](https://www.fastprep.io/low-level-design/car-rental-reservations)|Oct 22, 2026|
-|**Bloomberg LP**|[Design a Wordle Game Round](https://www.fastprep.io/low-level-design/wordle-game-round)|[![Practice][p]](https://www.fastprep.io/low-level-design/wordle-game-round)|Oct 22, 2026|
 |**Proofpoint**|[Design a Concurrent Sports Roster Service](https://www.fastprep.io/low-level-design/concurrent-sports-roster-service)|[![Practice][p]](https://www.fastprep.io/low-level-design/concurrent-sports-roster-service)|Oct 21, 2026|
 |**Amazon**|[Design a Package Delivery Assignment Domain](https://www.fastprep.io/low-level-design/package-delivery-assignment-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/package-delivery-assignment-domain)|Oct 17, 2026|
 |**Amazon**|[Design a Delivery Slot Booking Domain](https://www.fastprep.io/low-level-design/delivery-slot-booking-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/delivery-slot-booking-domain)|Oct 16, 2026|
