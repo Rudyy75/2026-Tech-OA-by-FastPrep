@@ -2,14 +2,15 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**808 questions**
+**810 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Bloomberg LP / Atlassian / Palo Alto Networks**|[Design a Streaming Top-K Hitters System](https://www.fastprep.io/system-design/streaming-top-k-hitters)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-top-k-hitters)|🔥 Dec 14, 2026|
+|**Rippling / Apple / Oracle / Confluent / Baseten / Google / Zoox / Atlassian**|[Design a Centralized Log Ingestion and Search Platform](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|[![Practice][p]](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|🔥 Dec 14, 2026|
 |**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|🔥 Dec 12, 2026|
-|**Bloomberg LP / Atlassian / Palo Alto Networks**|[Design a Streaming Top-K Hitters System](https://www.fastprep.io/system-design/streaming-top-k-hitters)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-top-k-hitters)|🔥 Dec 12, 2026|
 |**Amazon / Postman / The Walt Disney Company / Okta / Nutanix / DoorDash**|[Social News Feed With Live Engagement](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|[![Practice][p]](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|🔥 Dec 11, 2026|
 |**Snowflake / Amazon**|[Resilient REST Call Abstraction](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|[![Practice][p]](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|🔥 Dec 11, 2026|
 |**Salesforce / American Express / Booking.com / Capital One / Atlassian**|[Design a Goal-Driven Tool-Using Agent](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|[![Practice][p]](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|🔥 Dec 11, 2026|
@@ -22,6 +23,7 @@
 |**Atlassian**|[Design a Multi-Business Invoice System](https://www.fastprep.io/system-design/multi-business-invoice-system)|[![Practice][p]](https://www.fastprep.io/system-design/multi-business-invoice-system)|🔥 Dec 10, 2026|
 |**LinkedIn**|[Design an Ad Recommendation System for a Professional Network](https://www.fastprep.io/system-design/professional-network-ad-recommendation-system)|[![Practice][p]](https://www.fastprep.io/system-design/professional-network-ad-recommendation-system)|🔥 Dec 10, 2026|
 |**Netflix**|[Design a Competitive Ad Exclusion Service](https://www.fastprep.io/system-design/competitive-ad-exclusion-service)|[![Practice][p]](https://www.fastprep.io/system-design/competitive-ad-exclusion-service)|🔥 Dec 10, 2026|
+|**Amazon**|[Design an E-Book Library and Reading Sync Service](https://www.fastprep.io/system-design/ebook-library-and-reading-sync)|[![Practice][p]](https://www.fastprep.io/system-design/ebook-library-and-reading-sync)|🔥 Dec 10, 2026|
 |**DoorDash**|[Design a Three-Day Charity Donation Drive](https://www.fastprep.io/system-design/three-day-charity-event-system)|[![Practice][p]](https://www.fastprep.io/system-design/three-day-charity-event-system)|🔥 Dec 09, 2026|
 |**Google / Microsoft / LinkedIn / Yahoo**|[Design Learned Web Search Ranking](https://www.fastprep.io/system-design/learned-web-search-ranking)|[![Practice][p]](https://www.fastprep.io/system-design/learned-web-search-ranking)|🔥 Dec 09, 2026|
 |**BNSF Railway**|[Design a Track Status Service for Many Rail Terminals](https://www.fastprep.io/system-design/rail-track-status-source-of-truth)|[![Practice][p]](https://www.fastprep.io/system-design/rail-track-status-source-of-truth)|🔥 Dec 09, 2026|
@@ -31,6 +33,7 @@
 |**Google / Snap Inc. / Roblox**|[Design a Harmful-Content Classification Service](https://www.fastprep.io/system-design/harmful-content-classification-service)|[![Practice][p]](https://www.fastprep.io/system-design/harmful-content-classification-service)|🔥 Dec 08, 2026|
 |**Scribd / PostHog / Vanta / Attentive / Atlassian / Wayfair**|[Design a Product Feature Event Analytics Platform](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|[![Practice][p]](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|🔥 Dec 08, 2026|
 |**osttra**|[Fix an E-Commerce Database That Fails Under Load](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|[![Practice][p]](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|🔥 Dec 08, 2026|
+|**Google**|[Design a Multimodal Transit Journey Planner](https://www.fastprep.io/system-design/multimodal-transit-journey-planner)|[![Practice][p]](https://www.fastprep.io/system-design/multimodal-transit-journey-planner)|🔥 Dec 08, 2026|
 |**Oracle / Retell AI / Apple / Google / Walmart / Flipkart / Globalization Partners / Amazon / Reddit / Atlassian / Snowflake / Tennr / Teradata / Securonix / slice / Decagon / WisdomAI / Pinterest / NexHealth / Zoox / Salesforce**|[Design a Distributed Rate Limiter](https://www.fastprep.io/system-design/distributed-rate-limiter)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-rate-limiter)|🔥 Dec 07, 2026|
 |**Amazon / Lyft / Google / Pinterest / Snowflake / Datadog / Decagon**|[Design a Web Crawler](https://www.fastprep.io/system-design/web-crawler)|[![Practice][p]](https://www.fastprep.io/system-design/web-crawler)|🔥 Dec 07, 2026|
 |**Intuit**|[Design Personalized Search for a Streaming Catalog](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|🔥 Dec 07, 2026|
@@ -62,8 +65,8 @@
 |**OpenAI / Sprinter Health**|[Digital Game Distribution Platform](https://www.fastprep.io/system-design/digital-game-distribution-platform)|[![Practice][p]](https://www.fastprep.io/system-design/digital-game-distribution-platform)|🔥 Dec 02, 2026|
 |**ByteDance**|[Design Identity Resolution from Third-Party Logs](https://www.fastprep.io/system-design/third-party-log-identity-resolution)|[![Practice][p]](https://www.fastprep.io/system-design/third-party-log-identity-resolution)|🔥 Dec 02, 2026|
 |**Amazon**|[Design Real-Time Game Stats](https://www.fastprep.io/system-design/real-time-game-stats-platform)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-game-stats-platform)|🔥 Dec 01, 2026|
-|**Rubrik**|[Design a Secure Three-Tier Web Application](https://www.fastprep.io/system-design/secure-three-tier-web-application)|[![Practice][p]](https://www.fastprep.io/system-design/secure-three-tier-web-application)|🔥 Nov 30, 2026|
-|**Capital One**|[Design an Online Banking System](https://www.fastprep.io/system-design/online-banking-system)|[![Practice][p]](https://www.fastprep.io/system-design/online-banking-system)|🔥 Nov 30, 2026|
+|**Rubrik**|[Design a Secure Three-Tier Web Application](https://www.fastprep.io/system-design/secure-three-tier-web-application)|[![Practice][p]](https://www.fastprep.io/system-design/secure-three-tier-web-application)|🆕 Nov 30, 2026|
+|**Capital One**|[Design an Online Banking System](https://www.fastprep.io/system-design/online-banking-system)|[![Practice][p]](https://www.fastprep.io/system-design/online-banking-system)|🆕 Nov 30, 2026|
 |**OpenAI**|[Design a Device Demand-Response Control System](https://www.fastprep.io/system-design/device-demand-response-control-system)|[![Practice][p]](https://www.fastprep.io/system-design/device-demand-response-control-system)|🆕 Nov 29, 2026|
 |**Amazon / Tesla / Datadog / Oracle / Fleetx**|[Design a Video Storage and Streaming Platform](https://www.fastprep.io/system-design/video-storage-streaming-platform)|[![Practice][p]](https://www.fastprep.io/system-design/video-storage-streaming-platform)|🆕 Nov 28, 2026|
 |**Fleetx**|[Design a Vehicle Overspeed Alert System](https://www.fastprep.io/system-design/vehicle-overspeed-alert-system)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-overspeed-alert-system)|🆕 Nov 28, 2026|
@@ -194,9 +197,9 @@
 |**Reddit**|[Design a BigQuery Analytics Agent](https://www.fastprep.io/system-design/bigquery-analytics-agent)|[![Practice][p]](https://www.fastprep.io/system-design/bigquery-analytics-agent)|🆕 Nov 01, 2026|
 |**AMD**|[AI-Assisted Device Automation Workflow](https://www.fastprep.io/system-design/ai-assisted-device-automation-workflow)|[![Practice][p]](https://www.fastprep.io/system-design/ai-assisted-device-automation-workflow)|🆕 Oct 31, 2026|
 |**Apple**|[Design a Hardware Signal Sink to Object Storage](https://www.fastprep.io/system-design/hardware-signal-object-storage-sink)|[![Practice][p]](https://www.fastprep.io/system-design/hardware-signal-object-storage-sink)|🆕 Oct 31, 2026|
-|**Microsoft**|[Design a Financial Records Dashboard and History Table](https://www.fastprep.io/system-design/financial-records-dashboard-and-history-table)|[![Practice][p]](https://www.fastprep.io/system-design/financial-records-dashboard-and-history-table)|🆕 Oct 30, 2026|
-|**DoorDash**|[Design Payments for a Short High-Traffic Event](https://www.fastprep.io/system-design/high-traffic-event-payment-flow)|[![Practice][p]](https://www.fastprep.io/system-design/high-traffic-event-payment-flow)|🆕 Oct 30, 2026|
-|**Zomato / Eternal / Amazon / Tekion / Motive / Capgemini / Booking.com**|[Design an Online Ordering Platform](https://www.fastprep.io/system-design/online-ordering-platform)|[![Practice][p]](https://www.fastprep.io/system-design/online-ordering-platform)|🆕 Oct 30, 2026|
+|**Microsoft**|[Design a Financial Records Dashboard and History Table](https://www.fastprep.io/system-design/financial-records-dashboard-and-history-table)|[![Practice][p]](https://www.fastprep.io/system-design/financial-records-dashboard-and-history-table)|Oct 30, 2026|
+|**DoorDash**|[Design Payments for a Short High-Traffic Event](https://www.fastprep.io/system-design/high-traffic-event-payment-flow)|[![Practice][p]](https://www.fastprep.io/system-design/high-traffic-event-payment-flow)|Oct 30, 2026|
+|**Zomato / Eternal / Amazon / Tekion / Motive / Capgemini / Booking.com**|[Design an Online Ordering Platform](https://www.fastprep.io/system-design/online-ordering-platform)|[![Practice][p]](https://www.fastprep.io/system-design/online-ordering-platform)|Oct 30, 2026|
 |**Rippling**|[Design a Multi-Tenant Employee Leave Management System](https://www.fastprep.io/system-design/multi-tenant-employee-leave-management)|[![Practice][p]](https://www.fastprep.io/system-design/multi-tenant-employee-leave-management)|Oct 29, 2026|
 |**Databricks**|[Design a Durable Local Event Writer](https://www.fastprep.io/system-design/durable-local-event-writer)|[![Practice][p]](https://www.fastprep.io/system-design/durable-local-event-writer)|Oct 29, 2026|
 |**Databricks**|[Design a Chat Application with Message and Thread Deletion](https://www.fastprep.io/system-design/chat-message-and-thread-deletion)|[![Practice][p]](https://www.fastprep.io/system-design/chat-message-and-thread-deletion)|Oct 28, 2026|
@@ -207,7 +210,6 @@
 |**Uber**|[Meal Delivery to Train Passengers](https://www.fastprep.io/system-design/train-station-meal-delivery)|[![Practice][p]](https://www.fastprep.io/system-design/train-station-meal-delivery)|Oct 26, 2026|
 |**GoDaddy**|[Vehicle Violation Notifications](https://www.fastprep.io/system-design/vehicle-violation-notifications)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-violation-notifications)|Oct 26, 2026|
 |**ClearTax / Tesco**|[Design a Railway Search and Booking Platform](https://www.fastprep.io/system-design/railway-search-and-booking-platform)|[![Practice][p]](https://www.fastprep.io/system-design/railway-search-and-booking-platform)|Oct 26, 2026|
-|**Rippling / Apple / Oracle / Confluent / Baseten / Google / Zoox**|[Design a Centralized Log Ingestion and Search Platform](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|[![Practice][p]](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|Oct 26, 2026|
 |**Oracle / Wayfair / Microsoft**|[Design a Software Load Balancer](https://www.fastprep.io/system-design/software-load-balancer)|[![Practice][p]](https://www.fastprep.io/system-design/software-load-balancer)|Oct 26, 2026|
 |**ThoughtSpot / CARS24**|[Design a Priority-Aware Database Request Gateway](https://www.fastprep.io/system-design/priority-aware-database-request-gateway)|[![Practice][p]](https://www.fastprep.io/system-design/priority-aware-database-request-gateway)|Oct 25, 2026|
 |**Amazon**|[Design a Smart Meter Electricity Monitoring System](https://www.fastprep.io/system-design/smart-meter-electricity-monitoring)|[![Practice][p]](https://www.fastprep.io/system-design/smart-meter-electricity-monitoring)|Oct 24, 2026|
