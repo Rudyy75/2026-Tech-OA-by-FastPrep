@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (2,138)](formats/coding.md) · [SQL (29)](formats/sql.md) · [System design (810)](formats/system-design.md) · [Low-level design (264)](formats/low-level-design.md) · [AI coding (166)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (2,138)](formats/coding.md) · [SQL (29)](formats/sql.md) · [System design (810)](formats/system-design.md) · [Low-level design (266)](formats/low-level-design.md) · [AI coding (166)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -47,8 +47,10 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Amazon / Omnissa / Deloitte / Hiver**|[Design an Extensible Multi-Channel Alerting Platform](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|🔥 Dec 13, 2026|
 |**Confluent / Salesforce / Nielsen**|[Design and Implement a Thread-Safe Delayed Task Runner](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|🔥 Dec 13, 2026|
 |**Patreon / Nielsen**|[Design a Shopping Cart with Coupons](https://www.fastprep.io/low-level-design/shopping-cart-with-coupons)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-with-coupons)|🔥 Dec 13, 2026|
+|**Oracle**|[Design and Implement a Transactional Key-Value Store with LRU/LFU Eviction and TTL](https://www.fastprep.io/low-level-design/transactional-key-value-store-with-eviction-and-ttl)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/transactional-key-value-store-with-eviction-and-ttl)|🔥 Dec 13, 2026|
 |**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|System design|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|🔥 Dec 12, 2026|
 |**Amazon / Postman / The Walt Disney Company / Okta / Nutanix / DoorDash / House of EdTech**|[Social News Feed With Live Engagement](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|System design|[![Practice][p]](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|🔥 Dec 12, 2026|
+|**House of EdTech**|[Design and Implement a Time-Scheduled URL Shortener](https://www.fastprep.io/low-level-design/time-scheduled-url-shortener)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/time-scheduled-url-shortener)|🔥 Dec 12, 2026|
 |**Decagon**|[Design an AI Agent Rule Configuration Domain](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|🔥 Dec 11, 2026|
 |**Snowflake / Amazon**|[Resilient REST Call Abstraction](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|System design|[![Practice][p]](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|🔥 Dec 11, 2026|
 |**Salesforce / American Express / Booking.com / Capital One / Atlassian**|[Design a Goal-Driven Tool-Using Agent](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|System design|[![Practice][p]](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|🔥 Dec 11, 2026|
@@ -1654,6 +1656,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Anthropic**|[Worker Management, Part 3: Promotions and Salary](https://www.fastprep.io/problems/anthropic-worker-management-level-3)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-worker-management-level-3)|Jul 12, 2026|
 |**Anthropic**|[Worker Management, Part 4: Double-Paid Intervals](https://www.fastprep.io/problems/anthropic-worker-management-level-4)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-worker-management-level-4)|Jul 12, 2026|
 |**Anthropic**|[Cloud Storage Compression and Decompression](https://www.fastprep.io/problems/anthropic-cloud-storage-compression)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-cloud-storage-compression)|Jul 12, 2026|
-|**Anthropic**|[In-Memory Database Historical Lookup](https://www.fastprep.io/problems/anthropic-in-memory-database-historical-lookup)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-in-memory-database-historical-lookup)|Jul 12, 2026|
-|**Anthropic**|[Banking Pending Transfer Acceptance](https://www.fastprep.io/problems/anthropic-banking-pending-transfer-acceptance)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-banking-pending-transfer-acceptance)|Jul 12, 2026|
 <a id="bottom"></a>
