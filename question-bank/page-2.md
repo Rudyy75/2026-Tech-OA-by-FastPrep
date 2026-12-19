@@ -9,6 +9,9 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Anthropic**|[Worker Management, Part 1: Office Registration](https://www.fastprep.io/problems/anthropic-worker-management-level-1)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-worker-management-level-1)|Jul 12, 2026|
+|**Anthropic**|[Worker Management, Part 2: Top Workers](https://www.fastprep.io/problems/anthropic-worker-management-level-2)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-worker-management-level-2)|Jul 12, 2026|
+|**Anthropic**|[Worker Management, Part 3: Promotions and Salary](https://www.fastprep.io/problems/anthropic-worker-management-level-3)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-worker-management-level-3)|Jul 12, 2026|
 |**Anthropic**|[Worker Management, Part 4: Double-Paid Intervals](https://www.fastprep.io/problems/anthropic-worker-management-level-4)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-worker-management-level-4)|Jul 12, 2026|
 |**Anthropic**|[Cloud Storage Compression and Decompression](https://www.fastprep.io/problems/anthropic-cloud-storage-compression)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-cloud-storage-compression)|Jul 12, 2026|
 |**Anthropic**|[In-Memory Database Historical Lookup](https://www.fastprep.io/problems/anthropic-in-memory-database-historical-lookup)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-in-memory-database-historical-lookup)|Jul 12, 2026|

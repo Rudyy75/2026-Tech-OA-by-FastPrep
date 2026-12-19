@@ -2,18 +2,21 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**811 questions**
+**813 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
 |**PayPay / Stripe / Tesco**|[Design a Coupon Generation and Redemption Service](https://www.fastprep.io/system-design/coupon-generation-and-redemption-service)|[![Practice][p]](https://www.fastprep.io/system-design/coupon-generation-and-redemption-service)|🔥 Dec 18, 2026|
+|**Wise**|[Design a Share Sale Paid from Customer Balances](https://www.fastprep.io/system-design/customer-share-sale-from-account-balance)|[![Practice][p]](https://www.fastprep.io/system-design/customer-share-sale-from-account-balance)|🔥 Dec 18, 2026|
+|**Warner Music**|[Design Music Delivery to Streaming Services](https://www.fastprep.io/system-design/music-delivery-to-streaming-services)|[![Practice][p]](https://www.fastprep.io/system-design/music-delivery-to-streaming-services)|🔥 Dec 18, 2026|
 |**LinkedIn**|[Malicious IP Traffic Filtering Platform](https://www.fastprep.io/system-design/malicious-ip-traffic-filtering-platform)|[![Practice][p]](https://www.fastprep.io/system-design/malicious-ip-traffic-filtering-platform)|🔥 Dec 17, 2026|
-|**Zscaler / Amazon / Walmart / Stripe / ByteDance / Bloomberg LP / OpenAI / New Relic / Datadog / WhatNot / LinkedIn / Salesforce**|[Design a Global Service Metrics Monitoring and Alerting Platform](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|[![Practice][p]](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|🔥 Dec 16, 2026|
+|**Zscaler / Amazon / Walmart / Stripe / ByteDance / Bloomberg LP / OpenAI / New Relic / Datadog / WhatNot / LinkedIn / Salesforce**|[Design a Global Service Metrics Monitoring and Alerting Platform](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|[![Practice][p]](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|🔥 Dec 17, 2026|
+|**Bloomberg LP / Atlassian / Palo Alto Networks / LinkedIn**|[Design a Streaming Top-K Hitters System](https://www.fastprep.io/system-design/streaming-top-k-hitters)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-top-k-hitters)|🔥 Dec 17, 2026|
+|**Postman / Uber Freight / LinkedIn / Safe Security**|[Design a Calendar Event Collaboration System](https://www.fastprep.io/system-design/calendar-event-collaboration-system)|[![Practice][p]](https://www.fastprep.io/system-design/calendar-event-collaboration-system)|🔥 Dec 17, 2026|
 |**Oracle**|[Design Data-Loss Prevention and Recovery for a Distributed Store](https://www.fastprep.io/system-design/distributed-data-loss-prevention-and-recovery)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-data-loss-prevention-and-recovery)|🔥 Dec 16, 2026|
 |**ElevenLabs / Oracle**|[AI-Assisted Commerce Platform](https://www.fastprep.io/system-design/ai-assisted-commerce-platform)|[![Practice][p]](https://www.fastprep.io/system-design/ai-assisted-commerce-platform)|🔥 Dec 16, 2026|
-|**Bloomberg LP / Atlassian / Palo Alto Networks**|[Design a Streaming Top-K Hitters System](https://www.fastprep.io/system-design/streaming-top-k-hitters)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-top-k-hitters)|🔥 Dec 14, 2026|
 |**Rippling / Apple / Oracle / Confluent / Baseten / Google / Zoox / Atlassian**|[Design a Centralized Log Ingestion and Search Platform](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|[![Practice][p]](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|🔥 Dec 14, 2026|
 |**OpenAI / The D.E. Shaw Group / Zoox / Salesforce / Kotak Mahindra Bank / Mercor / Paytm / Patreon**|[Design an Online Payment Processing System](https://www.fastprep.io/system-design/online-payment-processing-system)|[![Practice][p]](https://www.fastprep.io/system-design/online-payment-processing-system)|🔥 Dec 14, 2026|
 |**Amazon / Oracle / JP Morgan Chase**|[Design a Netflix-Style Streaming Platform](https://www.fastprep.io/system-design/netflix-streaming-platform)|[![Practice][p]](https://www.fastprep.io/system-design/netflix-streaming-platform)|🔥 Dec 14, 2026|
@@ -124,7 +127,6 @@
 |**Meta**|[Design Friend-Shared Charts for a Music Player](https://www.fastprep.io/system-design/friend-shared-music-charts)|[![Practice][p]](https://www.fastprep.io/system-design/friend-shared-music-charts)|🆕 Nov 19, 2026|
 |**Charta Health**|[Design an AI Chart Review Pipeline for EMR Encounter Codes](https://www.fastprep.io/system-design/ai-chart-review-encounter-code-pipeline)|[![Practice][p]](https://www.fastprep.io/system-design/ai-chart-review-encounter-code-pipeline)|🆕 Nov 18, 2026|
 |**Rippling**|[Design Read-Only User Impersonation](https://www.fastprep.io/system-design/read-only-user-impersonation)|[![Practice][p]](https://www.fastprep.io/system-design/read-only-user-impersonation)|🆕 Nov 18, 2026|
-|**Postman / Uber Freight / LinkedIn / Safe Security**|[Design a Calendar Event Collaboration System](https://www.fastprep.io/system-design/calendar-event-collaboration-system)|[![Practice][p]](https://www.fastprep.io/system-design/calendar-event-collaboration-system)|🆕 Nov 18, 2026|
 |**Atlassian**|[Design an AI Assistant for Project Status, Risks and Blockers](https://www.fastprep.io/system-design/project-status-ai-assistant)|[![Practice][p]](https://www.fastprep.io/system-design/project-status-ai-assistant)|🆕 Nov 18, 2026|
 |**Atlassian**|[Design a Model Deployment Platform](https://www.fastprep.io/system-design/multi-team-model-deployment-platform)|[![Practice][p]](https://www.fastprep.io/system-design/multi-team-model-deployment-platform)|🆕 Nov 18, 2026|
 |**Google**|[Design a Read-Only Lookup Service for a Billion Records](https://www.fastprep.io/system-design/billion-id-read-only-lookup-service)|[![Practice][p]](https://www.fastprep.io/system-design/billion-id-read-only-lookup-service)|🆕 Nov 18, 2026|
