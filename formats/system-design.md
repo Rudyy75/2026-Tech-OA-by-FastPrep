@@ -2,12 +2,13 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**817 questions**
+**821 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Amazon**|[Design a Payment Backend for Smart Vending Machines](https://www.fastprep.io/system-design/vending-machine-payment-backend)|[![Practice][p]](https://www.fastprep.io/system-design/vending-machine-payment-backend)|🔥 Dec 25, 2026|
 |**Nuro / Motive**|[Design a Vehicle Sensor and Obstacle Data Platform](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|🔥 Dec 24, 2026|
 |**Verkada**|[Door Access Control System](https://www.fastprep.io/system-design/door-access-control-system)|[![Practice][p]](https://www.fastprep.io/system-design/door-access-control-system)|🔥 Dec 24, 2026|
 |**Agoda**|[Design a Supplier Booking-Pull Platform](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|[![Practice][p]](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|🔥 Dec 23, 2026|
@@ -29,6 +30,7 @@
 |**Postman / Uber Freight / LinkedIn / Safe Security**|[Design a Calendar Event Collaboration System](https://www.fastprep.io/system-design/calendar-event-collaboration-system)|[![Practice][p]](https://www.fastprep.io/system-design/calendar-event-collaboration-system)|🔥 Dec 17, 2026|
 |**Oracle**|[Design Data-Loss Prevention and Recovery for a Distributed Store](https://www.fastprep.io/system-design/distributed-data-loss-prevention-and-recovery)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-data-loss-prevention-and-recovery)|🔥 Dec 16, 2026|
 |**ElevenLabs / Oracle**|[AI-Assisted Commerce Platform](https://www.fastprep.io/system-design/ai-assisted-commerce-platform)|[![Practice][p]](https://www.fastprep.io/system-design/ai-assisted-commerce-platform)|🔥 Dec 16, 2026|
+|**Meta**|[Troubleshoot a Video Website on One Host](https://www.fastprep.io/system-design/single-host-video-site-troubleshooting)|[![Practice][p]](https://www.fastprep.io/system-design/single-host-video-site-troubleshooting)|🔥 Dec 16, 2026|
 |**Rippling / Google / Bloomberg LP**|[Design a Personalized News Aggregation Platform](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|[![Practice][p]](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|🔥 Dec 15, 2026|
 |**Xneeti**|[Design a Backward-Compatible Upgrade for a Bus Status API](https://www.fastprep.io/system-design/backward-compatible-bus-status-api)|[![Practice][p]](https://www.fastprep.io/system-design/backward-compatible-bus-status-api)|🔥 Dec 15, 2026|
 |**Xneeti**|[Design a Resilient Ingestion Worker for Unreliable Producers](https://www.fastprep.io/system-design/resilient-producer-ingestion-worker)|[![Practice][p]](https://www.fastprep.io/system-design/resilient-producer-ingestion-worker)|🔥 Dec 15, 2026|
@@ -36,6 +38,8 @@
 |**Xneeti**|[Split a Traffic Signal System into Three Services](https://www.fastprep.io/system-design/traffic-signal-control-service-split)|[![Practice][p]](https://www.fastprep.io/system-design/traffic-signal-control-service-split)|🔥 Dec 15, 2026|
 |**Snowflake**|[Design a Shared User Quota Authority](https://www.fastprep.io/system-design/shared-user-quota-authority)|[![Practice][p]](https://www.fastprep.io/system-design/shared-user-quota-authority)|🔥 Dec 15, 2026|
 |**Anthropic**|[Design Opaque-GPU Inference Capacity](https://www.fastprep.io/system-design/opaque-gpu-inference-capacity-review)|[![Practice][p]](https://www.fastprep.io/system-design/opaque-gpu-inference-capacity-review)|🔥 Dec 15, 2026|
+|**Verkada**|[Ad Server with Impression Budgets](https://www.fastprep.io/system-design/budgeted-ad-server)|[![Practice][p]](https://www.fastprep.io/system-design/budgeted-ad-server)|🔥 Dec 15, 2026|
+|**Microsoft**|[Candidate Build Check with Replayed Requests](https://www.fastprep.io/system-design/candidate-build-request-replay)|[![Practice][p]](https://www.fastprep.io/system-design/candidate-build-request-replay)|🔥 Dec 15, 2026|
 |**Rippling / Apple / Oracle / Confluent / Baseten / Google / Zoox / Atlassian**|[Design a Centralized Log Ingestion and Search Platform](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|[![Practice][p]](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|🔥 Dec 14, 2026|
 |**Amazon / Oracle / JP Morgan Chase**|[Design a Netflix-Style Streaming Platform](https://www.fastprep.io/system-design/netflix-streaming-platform)|[![Practice][p]](https://www.fastprep.io/system-design/netflix-streaming-platform)|🔥 Dec 14, 2026|
 |**Zoox / BNSF Railway**|[Design a Real-Time Fleet Location Display](https://www.fastprep.io/system-design/real-time-fleet-location-display)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-fleet-location-display)|🔥 Dec 14, 2026|
@@ -47,12 +51,12 @@
 |**osttra**|[Fix an E-Commerce Database That Fails Under Load](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|[![Practice][p]](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|🔥 Dec 13, 2026|
 |**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|🔥 Dec 12, 2026|
 |**Amazon / Postman / The Walt Disney Company / Okta / Nutanix / DoorDash / House of EdTech**|[Social News Feed With Live Engagement](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|[![Practice][p]](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|🔥 Dec 12, 2026|
-|**Snowflake / Amazon**|[Resilient REST Call Abstraction](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|[![Practice][p]](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|🔥 Dec 11, 2026|
-|**Salesforce / American Express / Booking.com / Capital One / Atlassian**|[Design a Goal-Driven Tool-Using Agent](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|[![Practice][p]](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|🔥 Dec 11, 2026|
-|**Rippling / Retool / Microsoft**|[Design a Room-Type Hotel Booking System](https://www.fastprep.io/system-design/room-type-hotel-booking-system)|[![Practice][p]](https://www.fastprep.io/system-design/room-type-hotel-booking-system)|🔥 Dec 11, 2026|
-|**Confluent / Wayfair / Atlassian / Microsoft**|[Diagnose and Scale a Multi-Region Cloud Service](https://www.fastprep.io/system-design/evidence-led-multi-region-service-evolution)|[![Practice][p]](https://www.fastprep.io/system-design/evidence-led-multi-region-service-evolution)|🔥 Dec 11, 2026|
-|**Microsoft**|[Design an Ad Allocation Simulator with Mutual Exclusion](https://www.fastprep.io/system-design/ad-allocation-simulator)|[![Practice][p]](https://www.fastprep.io/system-design/ad-allocation-simulator)|🔥 Dec 11, 2026|
-|**Intuit**|[Design Smart-Lock Access for Short-Term Rentals](https://www.fastprep.io/system-design/short-term-rental-smart-lock-access)|[![Practice][p]](https://www.fastprep.io/system-design/short-term-rental-smart-lock-access)|🔥 Dec 11, 2026|
+|**Snowflake / Amazon**|[Resilient REST Call Abstraction](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|[![Practice][p]](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|🆕 Dec 11, 2026|
+|**Salesforce / American Express / Booking.com / Capital One / Atlassian**|[Design a Goal-Driven Tool-Using Agent](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|[![Practice][p]](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|🆕 Dec 11, 2026|
+|**Rippling / Retool / Microsoft**|[Design a Room-Type Hotel Booking System](https://www.fastprep.io/system-design/room-type-hotel-booking-system)|[![Practice][p]](https://www.fastprep.io/system-design/room-type-hotel-booking-system)|🆕 Dec 11, 2026|
+|**Confluent / Wayfair / Atlassian / Microsoft**|[Diagnose and Scale a Multi-Region Cloud Service](https://www.fastprep.io/system-design/evidence-led-multi-region-service-evolution)|[![Practice][p]](https://www.fastprep.io/system-design/evidence-led-multi-region-service-evolution)|🆕 Dec 11, 2026|
+|**Microsoft**|[Design an Ad Allocation Simulator with Mutual Exclusion](https://www.fastprep.io/system-design/ad-allocation-simulator)|[![Practice][p]](https://www.fastprep.io/system-design/ad-allocation-simulator)|🆕 Dec 11, 2026|
+|**Intuit**|[Design Smart-Lock Access for Short-Term Rentals](https://www.fastprep.io/system-design/short-term-rental-smart-lock-access)|[![Practice][p]](https://www.fastprep.io/system-design/short-term-rental-smart-lock-access)|🆕 Dec 11, 2026|
 |**Bloomberg LP**|[Design a Sign-In Greeting API](https://www.fastprep.io/system-design/sign-in-greeting-api)|[![Practice][p]](https://www.fastprep.io/system-design/sign-in-greeting-api)|🆕 Dec 10, 2026|
 |**Atlassian**|[Design a Multi-Business Invoice System](https://www.fastprep.io/system-design/multi-business-invoice-system)|[![Practice][p]](https://www.fastprep.io/system-design/multi-business-invoice-system)|🆕 Dec 10, 2026|
 |**LinkedIn**|[Design an Ad Recommendation System for a Professional Network](https://www.fastprep.io/system-design/professional-network-ad-recommendation-system)|[![Practice][p]](https://www.fastprep.io/system-design/professional-network-ad-recommendation-system)|🆕 Dec 10, 2026|
@@ -169,11 +173,11 @@
 |**Atlassian**|[Design Enterprise Search with AI-Generated Answers](https://www.fastprep.io/system-design/enterprise-search-with-ai-answers)|[![Practice][p]](https://www.fastprep.io/system-design/enterprise-search-with-ai-answers)|🆕 Nov 11, 2026|
 |**Amazon / Druva**|[Design Device Backup and Restore](https://www.fastprep.io/system-design/device-backup-and-restore)|[![Practice][p]](https://www.fastprep.io/system-design/device-backup-and-restore)|🆕 Nov 11, 2026|
 |**Tesla**|[Design a Content Delivery Network](https://www.fastprep.io/system-design/content-delivery-network)|[![Practice][p]](https://www.fastprep.io/system-design/content-delivery-network)|🆕 Nov 11, 2026|
-|**LinkedIn / Confluent / Shield AI / Snap Inc. / OpenAI / Datadog**|[CI/CD Pipeline Orchestration System](https://www.fastprep.io/system-design/ci-cd-pipeline-orchestration-system)|[![Practice][p]](https://www.fastprep.io/system-design/ci-cd-pipeline-orchestration-system)|🆕 Nov 10, 2026|
-|**Amazon**|[Design a Bootloader That Safely Updates Device Firmware](https://www.fastprep.io/system-design/bootloader-firmware-application-update)|[![Practice][p]](https://www.fastprep.io/system-design/bootloader-firmware-application-update)|🆕 Nov 10, 2026|
-|**Harvey**|[Design Bulk Document Question Answering into a Results Table](https://www.fastprep.io/system-design/bulk-document-question-answer-table)|[![Practice][p]](https://www.fastprep.io/system-design/bulk-document-question-answer-table)|🆕 Nov 10, 2026|
-|**LinkedIn**|[Design Required-Approver Resolution for Pull Requests](https://www.fastprep.io/system-design/pull-request-approver-resolution)|[![Practice][p]](https://www.fastprep.io/system-design/pull-request-approver-resolution)|🆕 Nov 10, 2026|
-|**Cursor / Amazon**|[Design a Versioned IDE Settings Sync System](https://www.fastprep.io/system-design/versioned-ide-settings-sync)|[![Practice][p]](https://www.fastprep.io/system-design/versioned-ide-settings-sync)|🆕 Nov 10, 2026|
+|**LinkedIn / Confluent / Shield AI / Snap Inc. / OpenAI / Datadog**|[CI/CD Pipeline Orchestration System](https://www.fastprep.io/system-design/ci-cd-pipeline-orchestration-system)|[![Practice][p]](https://www.fastprep.io/system-design/ci-cd-pipeline-orchestration-system)|Nov 10, 2026|
+|**Amazon**|[Design a Bootloader That Safely Updates Device Firmware](https://www.fastprep.io/system-design/bootloader-firmware-application-update)|[![Practice][p]](https://www.fastprep.io/system-design/bootloader-firmware-application-update)|Nov 10, 2026|
+|**Harvey**|[Design Bulk Document Question Answering into a Results Table](https://www.fastprep.io/system-design/bulk-document-question-answer-table)|[![Practice][p]](https://www.fastprep.io/system-design/bulk-document-question-answer-table)|Nov 10, 2026|
+|**LinkedIn**|[Design Required-Approver Resolution for Pull Requests](https://www.fastprep.io/system-design/pull-request-approver-resolution)|[![Practice][p]](https://www.fastprep.io/system-design/pull-request-approver-resolution)|Nov 10, 2026|
+|**Cursor / Amazon**|[Design a Versioned IDE Settings Sync System](https://www.fastprep.io/system-design/versioned-ide-settings-sync)|[![Practice][p]](https://www.fastprep.io/system-design/versioned-ide-settings-sync)|Nov 10, 2026|
 |**Pinterest / OpenAI / Axon / Tesla**|[Design a Blob Storage Service](https://www.fastprep.io/system-design/blob-storage-service)|[![Practice][p]](https://www.fastprep.io/system-design/blob-storage-service)|Nov 09, 2026|
 |**DocuSign / Agoda**|[Design a Live Location Tracking Service](https://www.fastprep.io/system-design/live-location-tracking-service)|[![Practice][p]](https://www.fastprep.io/system-design/live-location-tracking-service)|Nov 08, 2026|
 |**Oracle / Nubank**|[Design a Rolling Top-Users Event Leaderboard](https://www.fastprep.io/system-design/rolling-top-users-event-window)|[![Practice][p]](https://www.fastprep.io/system-design/rolling-top-users-event-window)|Nov 07, 2026|
