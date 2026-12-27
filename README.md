@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (2,138)](formats/coding.md) · [SQL (29)](formats/sql.md) · [System design (822)](formats/system-design.md) · [Low-level design (271)](formats/low-level-design.md) · [AI coding (167)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (2,138)](formats/coding.md) · [SQL (29)](formats/sql.md) · [System design (823)](formats/system-design.md) · [Low-level design (271)](formats/low-level-design.md) · [AI coding (167)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -37,6 +37,8 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Amazon / Oracle / JP Morgan Chase / HubSpot**|[Design a Netflix-Style Streaming Platform](https://www.fastprep.io/system-design/netflix-streaming-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/netflix-streaming-platform)|🔥 Dec 26, 2026|
 |**The D.E. Shaw Group / Uber / Infosys / Google**|[Design and Implement a Parking Lot](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|🔥 Dec 26, 2026|
 |**Postman / HubSpot**|[Design a Multi-Provider Weather Forecast Service](https://www.fastprep.io/system-design/multi-provider-weather-forecast-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-provider-weather-forecast-service)|🔥 Dec 26, 2026|
+|**GoodScore / amo / MongoDB**|[Design and Implement a Thread-Safe In-Memory Task Queue](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|🔥 Dec 26, 2026|
+|**Google**|[Design a Validation Service Backed by a Third Party](https://www.fastprep.io/system-design/third-party-validation-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/third-party-validation-service)|🔥 Dec 26, 2026|
 |**Amazon / Groww**|[Design and Implement a Shopping Cart Price Calculator](https://www.fastprep.io/low-level-design/shopping-cart-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-domain)|🔥 Dec 25, 2026|
 |**Amazon**|[Design a Payment Backend for Smart Vending Machines](https://www.fastprep.io/system-design/vending-machine-payment-backend)|System design|[![Practice][p]](https://www.fastprep.io/system-design/vending-machine-payment-backend)|🔥 Dec 25, 2026|
 |**Harvey / Nike, Inc. / GEP / Microsoft / Hallmark Global Technologies / Netsmart / OneSpan**|[Grounded Document-Vault Question Answering](https://www.fastprep.io/system-design/grounded-document-vault-question-answering)|System design|[![Practice][p]](https://www.fastprep.io/system-design/grounded-document-vault-question-answering)|🔥 Dec 25, 2026|
@@ -529,7 +531,6 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**BNSF Railway / Hartford Financial Services**|[Design a Resilient High-Traffic Quote API](https://www.fastprep.io/system-design/resilient-high-traffic-quote-api)|System design|[![Practice][p]](https://www.fastprep.io/system-design/resilient-high-traffic-quote-api)|Sep 30, 2026|
 |**BNSF Railway**|[Implement a Railway Quote Service Layer](https://www.fastprep.io/project-coding/bnsf-railway-quote-service-layer)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/bnsf-railway-quote-service-layer)|Sep 30, 2026|
 |**Google**|[Design and Implement a Concurrent Priority Task Scheduler](https://www.fastprep.io/low-level-design/concurrent-priority-timeout-task-scheduler)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/concurrent-priority-timeout-task-scheduler)|Sep 30, 2026|
-|**GoodScore / amo**|[Design and Implement a Thread-Safe In-Memory Task Queue](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|Sep 30, 2026|
 |**Bloomberg LP / amo**|[Design Daily Database Query and Email Delivery](https://www.fastprep.io/system-design/daily-database-query-email-delivery)|System design|[![Practice][p]](https://www.fastprep.io/system-design/daily-database-query-email-delivery)|Sep 30, 2026|
 |**Navi**|[Design a Metro and Bus Booking Platform](https://www.fastprep.io/system-design/multimodal-transit-booking-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multimodal-transit-booking-platform)|Sep 30, 2026|
 |**amo**|[Design a Time-Zone-Aware Birthday Notification Service](https://www.fastprep.io/system-design/timezone-aware-birthday-notification-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/timezone-aware-birthday-notification-service)|Sep 30, 2026|
@@ -1652,5 +1653,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**IBM**|[Count Strictly Increasing Subsequences of Length 3](https://www.fastprep.io/problems/ibm-count-increasing-subsequences-length-three)|Coding|[![Practice][p]](https://www.fastprep.io/problems/ibm-count-increasing-subsequences-length-three)|Jul 15, 2026|
 |**Goldman Sachs**|[Alternating Parity Permutations](https://www.fastprep.io/problems/goldman-sachs-alternating-parity-permutations)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goldman-sachs-alternating-parity-permutations)|Jul 15, 2026|
 |**Arcesium**|[Ordered Payload Release](https://www.fastprep.io/problems/arcesium-ordered-payload-release)|Coding|[![Practice][p]](https://www.fastprep.io/problems/arcesium-ordered-payload-release)|Jul 15, 2026|
-|**ByteDance**|[Most Frequent Integer with Smaller Tie-Break](https://www.fastprep.io/problems/bytedance-most-frequent-integer-smaller-tie)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bytedance-most-frequent-integer-smaller-tie)|Jul 15, 2026|
 <a id="bottom"></a>
