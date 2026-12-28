@@ -2,12 +2,13 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**829 questions**
+**831 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Publicis Sapient**|[Design an Online Store That Survives the Loss of a Region](https://www.fastprep.io/system-design/online-store-with-region-failover)|[![Practice][p]](https://www.fastprep.io/system-design/online-store-with-region-failover)|🔥 Dec 27, 2026|
 |**Zscaler / Amazon / Walmart / Stripe / ByteDance / Bloomberg LP / OpenAI / New Relic / Datadog / WhatNot / LinkedIn / Salesforce / MongoDB**|[Design a Global Service Metrics Monitoring and Alerting Platform](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|[![Practice][p]](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|🔥 Dec 26, 2026|
 |**Amazon / Oracle / JP Morgan Chase / HubSpot**|[Design a Netflix-Style Streaming Platform](https://www.fastprep.io/system-design/netflix-streaming-platform)|[![Practice][p]](https://www.fastprep.io/system-design/netflix-streaming-platform)|🔥 Dec 26, 2026|
 |**Postman / HubSpot**|[Design a Multi-Provider Weather Forecast Service](https://www.fastprep.io/system-design/multi-provider-weather-forecast-service)|[![Practice][p]](https://www.fastprep.io/system-design/multi-provider-weather-forecast-service)|🔥 Dec 26, 2026|
@@ -108,6 +109,7 @@
 |**Pinterest / Apple**|[Design a Real-Time Category Leaderboard](https://www.fastprep.io/system-design/real-time-category-leaderboard)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-category-leaderboard)|🆕 Dec 03, 2026|
 |**Latent**|[Design a Prior-Authorization Worklist and Digest](https://www.fastprep.io/system-design/prior-authorization-worklist-and-digest)|[![Practice][p]](https://www.fastprep.io/system-design/prior-authorization-worklist-and-digest)|🆕 Dec 03, 2026|
 |**Microsoft**|[Design an AI Copilot for Reviewing Student Code](https://www.fastprep.io/system-design/ai-code-review-copilot-for-teachers)|[![Practice][p]](https://www.fastprep.io/system-design/ai-code-review-copilot-for-teachers)|🆕 Dec 03, 2026|
+|**Amazon**|[Design a Cart Page with Likes from Facebook Friends](https://www.fastprep.io/system-design/cart-page-facebook-friend-likes)|[![Practice][p]](https://www.fastprep.io/system-design/cart-page-facebook-friend-likes)|🆕 Dec 03, 2026|
 |**Motive / Meta / Amazon**|[Design a Short-Video Sharing Platform](https://www.fastprep.io/system-design/short-video-sharing-platform)|[![Practice][p]](https://www.fastprep.io/system-design/short-video-sharing-platform)|🆕 Dec 02, 2026|
 |**DoorDash / Robinhood / Snowflake / Postman / Figma / LinkedIn / Airbnb / Nextdoor / Decagon / Amazon / Cursor / Temporal / Sumo Logic / Zip / HyperVerge / NVIDIA / Paytm / Cashfree Payments / Nuro / Microsoft**|[Design a Scheduled Job Execution System](https://www.fastprep.io/system-design/scheduled-job-execution-system)|[![Practice][p]](https://www.fastprep.io/system-design/scheduled-job-execution-system)|🆕 Dec 02, 2026|
 |**Pinterest / DoorDash / Patreon / The Walt Disney Company / JioStar / Meta / Amazon / ByteDance**|[Design an Ad Event Measurement Platform](https://www.fastprep.io/system-design/ad-event-measurement-platform)|[![Practice][p]](https://www.fastprep.io/system-design/ad-event-measurement-platform)|🆕 Dec 02, 2026|
