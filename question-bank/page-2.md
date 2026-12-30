@@ -9,6 +9,11 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Google**|[Maximum Programmer-Problem Matching](https://www.fastprep.io/problems/google-maximum-programmer-problem-matching)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-maximum-programmer-problem-matching)|Jul 19, 2026|
+|**Google**|[Design Distributed Streaming Skill Matching](https://www.fastprep.io/system-design/distributed-streaming-skill-matching-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/distributed-streaming-skill-matching-platform)|Jul 19, 2026|
+|**Visa**|[Minimum Score of a Path Between Cities](https://www.fastprep.io/problems/visa-minimum-score-path-between-cities)|Coding|[![Practice][p]](https://www.fastprep.io/problems/visa-minimum-score-path-between-cities)|Jul 18, 2026|
+|**IDFC**|[Smallest Adjacent Concatenation](https://www.fastprep.io/problems/idfc-smallest-adjacent-concatenation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/idfc-smallest-adjacent-concatenation)|Jul 18, 2026|
+|**IDFC**|[Minimum Cake Cuts](https://www.fastprep.io/problems/idfc-minimum-cake-cuts)|Coding|[![Practice][p]](https://www.fastprep.io/problems/idfc-minimum-cake-cuts)|Jul 18, 2026|
 |**Apple / Atlassian / Wayfair**|[Design a Large JSON and XML Transformation Service](https://www.fastprep.io/system-design/large-json-transformation-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/large-json-transformation-service)|Jul 18, 2026|
 |**Cursor**|[Design and Implement a Pluggable Notification Rate Limiter](https://www.fastprep.io/low-level-design/pluggable-notification-rate-limiter)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/pluggable-notification-rate-limiter)|Jul 18, 2026|
 |**Goldman Sachs**|[Inherited Role Permissions](https://www.fastprep.io/problems/goldman-sachs-role-permissions)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goldman-sachs-role-permissions)|Jul 17, 2026|
@@ -1830,8 +1835,4 @@
 |**Zillow**|[Design a Mobile Chat App](https://www.fastprep.io/system-design/mobile-chat-app)|System design|[![Practice][p]](https://www.fastprep.io/system-design/mobile-chat-app)|Apr 01, 2018|
 |**Zillow**|[Design a Mobile Contacts App](https://www.fastprep.io/system-design/mobile-contacts-app)|System design|[![Practice][p]](https://www.fastprep.io/system-design/mobile-contacts-app)|Apr 01, 2018|
 |**Patreon**|[Design a Photo-Sharing iOS App](https://www.fastprep.io/system-design/mobile-photo-sharing-app)|System design|[![Practice][p]](https://www.fastprep.io/system-design/mobile-photo-sharing-app)|Mar 01, 2018|
-|**Capital One**|[Encrypt Every Customer File in a Folder](https://www.fastprep.io/project-coding/capital-one-encrypt-customer-files)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/capital-one-encrypt-customer-files)|Feb 21, 2017|
-|**ZipRecruiter**|[Design a Community URL Shortening Service](https://www.fastprep.io/system-design/community-url-shortening-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/community-url-shortening-service)|Feb 03, 2017|
-|**Morgan Stanley**|[Design Employee Username and Birth Date Rules](https://www.fastprep.io/low-level-design/employee-username-birthdate-rules)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/employee-username-birthdate-rules)|Oct 10, 2015|
-|**Zillow**|[Design Memory-Efficient Loading of a Large Dataset](https://www.fastprep.io/system-design/memory-efficient-large-dataset-load)|System design|[![Practice][p]](https://www.fastprep.io/system-design/memory-efficient-large-dataset-load)|Apr 01, 2015|
 <a id="bottom"></a>
