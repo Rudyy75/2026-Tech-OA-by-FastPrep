@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Morgan Stanley**|[Design a Company Payroll Allocation Database](https://www.fastprep.io/system-design/company-payroll-allocation-database)|System design|[![Practice][p]](https://www.fastprep.io/system-design/company-payroll-allocation-database)|May 11, 2018|
 |**Headlands Technologies**|[Design an Incremental Lattice Coverage Tracker](https://www.fastprep.io/low-level-design/lattice-segment-coverage-tracker)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/lattice-segment-coverage-tracker)|Apr 17, 2018|
 |**Zillow**|[Design a Mobile Chat App](https://www.fastprep.io/system-design/mobile-chat-app)|System design|[![Practice][p]](https://www.fastprep.io/system-design/mobile-chat-app)|Apr 01, 2018|
 |**Zillow**|[Design a Mobile Contacts App](https://www.fastprep.io/system-design/mobile-contacts-app)|System design|[![Practice][p]](https://www.fastprep.io/system-design/mobile-contacts-app)|Apr 01, 2018|
