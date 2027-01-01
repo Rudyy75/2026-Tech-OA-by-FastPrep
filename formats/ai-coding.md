@@ -2,12 +2,13 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**167 questions**
+**168 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**NVIDIA**|[Build a Native Metrics Collector](https://www.fastprep.io/project-coding/nvidia-native-metrics-collector)|[![Practice][p]](https://www.fastprep.io/project-coding/nvidia-native-metrics-collector)|🔥 Dec 29, 2026|
 |**Bilt Rewards**|[Calculate Reward Points with a Flaky Bonus API](https://www.fastprep.io/project-coding/bilt-rewards-transaction-points-bonus-api)|[![Practice][p]](https://www.fastprep.io/project-coding/bilt-rewards-transaction-points-bonus-api)|🔥 Dec 22, 2026|
 |**DoorDash**|[Build a Refund Workflow DAG with Local HTTP Services](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|[![Practice][p]](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|🔥 Dec 21, 2026|
 |**Vanta**|[Add Access Control to a Document API](https://www.fastprep.io/project-coding/vanta-document-sharing-access-control)|[![Practice][p]](https://www.fastprep.io/project-coding/vanta-document-sharing-access-control)|🆕 Dec 13, 2026|
